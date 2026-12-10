@@ -1,0 +1,32 @@
+@media (max-width:576px){
+    .one{
+        background-color: blue;
+        color: aqua;
+    }
+}
+@media (min-width:576px) and (max-width:768px){
+    .one{
+        background-color: #37ff00;
+        color: #011414;
+    }
+}
+@media (min-width:768px) and (max-width:992px){
+    .one{
+        background-color: #ff7700;
+        color: black;
+    }
+}
+@media(min-width:992px) and (max-width:1200px){
+    .one{
+        background-color: pink;
+        color: black;
+
+    }
+}
+@media(min-width:1200px){
+    .one{
+        background-color: aqua;
+        color: black;
+    }
+}
+

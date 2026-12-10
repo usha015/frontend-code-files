@@ -1,0 +1,72 @@
+*{
+    margin:0%;
+}
+
+.navbar{
+    background-color:aqua;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    padding: 2px;
+}
+
+.navbar a{
+    color: rgb(0, 89, 255);
+    font-size: 19px;
+    font-family: 'Times New Roman', Times, serif;
+    text-decoration: none;
+    font-weight: bolder;
+}
+#about{
+    display: flex;
+    flex-direction: row;
+    background-image:url(https://images.pexels.com/photos/997443/pexels-photo-997443.jpeg?cs=srgb&dl=background-black-and-white-dawn-997443.jpg&fm=jpg) ;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    width: 180vh;
+    height: 100vh;
+}
+.leftcontent{
+    padding:40px;
+}
+.leftcontent h1{
+    margin-bottom: 20px;
+    color: white;
+    font-size: 50px;
+}
+.leftcontent h4{
+    margin-bottom: 20px;
+    color: white;
+    text-decoration: underline gold 3px;
+}
+.leftcontent p{
+    margin-bottom: 20px;
+    color: white;
+
+}
+.leftcontent button{
+    background-color: gold;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 30px 0px;
+    font-size: 10px;
+
+}
+#skills{
+    display:flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-around;
+
+}
+
+#skills div{
+    border: 1px solid black;
+    width: 15%;
+    margin: 30px;
+    text-align: center;
+    padding: 10px;
+}
+
